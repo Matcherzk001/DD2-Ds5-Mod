@@ -1,0 +1,19 @@
+# Local issue and spec drafts
+/.scratch/
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
